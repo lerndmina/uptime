@@ -310,7 +310,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "46.84%",
+    "uptimeYear": "46.83%",
     "time": 6780,
     "timeDay": 19415,
     "timeWeek": 19518,
@@ -384,7 +384,7 @@
       "2026-07-01": 1440,
       "2026-06-30": 1419,
       "2026-07-16": 46,
-      "2026-12-11": 893,
+      "2026-12-11": 899,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -532,17 +532,17 @@
     "url": "$SEEDBOX_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "seedbox-for-my-linux-is-os",
-    "status": "down",
+    "status": "up",
     "uptime": "98.23%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.55%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.88%",
-    "time": 1561,
-    "timeDay": 1217,
-    "timeWeek": 1376,
-    "timeMonth": 1721,
-    "timeYear": 1536,
+    "time": 1560,
+    "timeDay": 1138,
+    "timeWeek": 1341,
+    "timeMonth": 1705,
+    "timeYear": 1535,
     "dailyMinutesDown": {
       "2025-12-12": 16,
       "2026-05-01": 27,
@@ -555,7 +555,7 @@
       "2026-10-25": 6,
       "2026-11-04": 22,
       "2026-11-05": 79,
-      "2026-12-11": 0
+      "2026-12-11": 6
     }
   }
 ]
